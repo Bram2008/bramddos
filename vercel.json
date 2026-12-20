@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "framework": "go",
+  "functions": {
+    "Slayer.go": {
+      "runtime": "@vercel/go@latest",
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/Slayer.go"
+    }
+  ]
+}
